@@ -1,13 +1,13 @@
 {
   "hardware": "solar-s3-480-v1",
-  "version": "v1.0.5",
-  "commit": "dc6070bc1732",
+  "version": "v1.0.6",
+  "commit": "11b3787796bc",
   "schema": 1,
-  "image_size": 1849328,
-  "sha256": "9e2dac029316ae35895ba674f6f8df15844f8944b76ac2ae0dafcb271a4cb81d",
+  "image_size": 1898096,
+  "sha256": "989b6c68027a5ed22d19fd926b03c3014a236215d90600d09ad72ccfb28fa6c3",
   "format": "solarota-1",
   "project": "solar-display",
   "channel": "stable",
-  "package_url": "https://github.com/toblum/firmware-releases/releases/download/solar-display-v1.0.5/firmware.solarota",
-  "package_size": 1849484
+  "package_url": "https://github.com/toblum/firmware-releases/releases/download/solar-display-v1.0.6/firmware.solarota",
+  "package_size": 1898252
 }
